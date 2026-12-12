@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <title>Somali Language</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app" id="top">
+    <header class="topbar"><h1>Somali Language</h1><button class="theme-toggle" id="themeToggle" type="button" aria-label="Beddel muuqaalka"><span id="themeIcon">☀</span><span id="themeLabel">Maalin</span></button></header>
+    <div class="quiz-intro"><span>40 su’aalood</span><i></i><span>5 cutub</span><i></i><span>Fudud · Dhexe · Adag</span></div>
+
+    <div class="quiz-layout">
+      <section class="quiz-main">
+        <div class="section-head">
+          <h2>Imtixaanka</h2>
+          <p>Dooro jawaabta saxda ah, dabadeed gudbi si aad u aragto natiijadaada.</p>
+        </div>
+        <form id="quizForm">
+          <div id="questionList"></div>
+          <div class="submit-wrap">
+            <button class="submit-btn" type="submit">Gudbi jawaabaha <b>→</b></button>
+            <small>Su’aalaha bannaan dhibco ma helayaan.</small>
+          </div>
+        </form>
+      </section>
+
+      <aside class="side-panel">
+        <section class="progress-card">
+          <h2>Horumarkaaga</h2>
+          <div class="progress-content">
+            <div class="progress-ring" id="progressRing"><div><b id="percent">0%</b><small>la qabtay</small></div></div>
+            <div class="progress-numbers"><strong><span id="answeredCount">0</span><small> laga jawaabay</small></strong><span>40 guud ahaan</span></div>
+          </div>
+          <div class="map-title">Su’aalaha <small>taabo si aad ugu booddo</small></div>
+          <nav class="question-map" id="questionMap" aria-label="U bood su'aal"></nav>
+          <div class="chapter-key"><span><i class="key-dot k2"></i>Habdhigaal</span><span><i class="key-dot k3"></i>Magacyo</span><span><i class="key-dot k4"></i>Magacuyaal</span><span><i class="key-dot k5"></i>Falal</span><span><i class="key-dot k7"></i>Lahjado</span></div>
+        </section>
+      </aside>
+    </div>
+    <section class="results" id="results" hidden aria-live="polite"></section>
+  </main>
+</body>
+</html>
